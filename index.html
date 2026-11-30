@@ -6,7 +6,7 @@
     <meta name="mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="theme-color" content="#0f172a">
-    <title>ProdTrack MES | Control de Producción y KPIs</title>
+    <title>Reporte de Producción | Control y KPIs</title>
     <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
     <!-- Font Awesome para iconografía industrial -->
@@ -193,7 +193,7 @@
                     </div>
                     <div class="min-w-0">
                         <div class="flex items-center gap-1.5">
-                            <h1 class="text-base sm:text-xl font-extrabold tracking-tight text-white truncate">ProdTrack <span class="text-blue-400">MES</span></h1>
+                            <h1 class="text-base sm:text-xl font-extrabold tracking-tight text-white truncate">Reporte de Producción</h1>
                             <span class="inline-flex items-center px-1.5 py-0.5 rounded text-[10px] font-bold bg-slate-800 text-slate-300 border border-slate-700 shrink-0"><span id="headerLineCountBadge">12</span> LÍN.</span>
                         </div>
                         <p class="text-[11px] sm:text-xs text-slate-400 truncate">Control de Planta y KPIs</p>
@@ -740,7 +740,7 @@
     <!-- Footer (Solo escritorio) -->
     <footer class="hidden md:block bg-white border-t border-slate-200 py-4 mt-8">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-slate-500">
-            <div>ProdTrack MES — Sistema de Captura de Planta y Google Sheets</div>
+            <div>Reporte de Producción — Sistema de Captura de Planta y Google Sheets</div>
             <div>Formato compatible con Google Sheets, Microsoft Excel (.xlsx) y Power BI</div>
         </div>
     </footer>
@@ -1291,7 +1291,7 @@
             const avgRate = netHours > 0 ? sumGood / netHours : 0;
 
             const whatsappText =
-                `📊 *CIERRE DE TURNO - PRODTRACK MES*\n` +
+                `📊 *CIERRE DE TURNO - REPORTE DE PRODUCCIÓN*\n` +
                 `📅 *Fecha:* ${currentDate} | 🕒 *Turno:* ${currentShift}\n` +
                 `────────────────────\n` +
                 `✅ *Prod. Conforme:* ${formatNumber(sumGood, 1)} kg\n` +
